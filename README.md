@@ -39,4 +39,28 @@ DSA PRACTICE
 |  |
 | ------- |
 | [1053-previous-permutation-with-one-swap](https://github.com/Jayanand07/PEP-LEETCODE/tree/master/1053-previous-permutation-with-one-swap) |
+## Math
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Jayanand07/PEP-LEETCODE/tree/master/0292-nim-game) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Jayanand07/PEP-LEETCODE/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Jayanand07/PEP-LEETCODE/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Jayanand07/PEP-LEETCODE/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Jayanand07/PEP-LEETCODE/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Jayanand07/PEP-LEETCODE/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
